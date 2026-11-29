@@ -1,0 +1,192 @@
+scan,batch,batch_note,probe_range_au,signal_pct,distance_shown,unit,distance_au,limit_au,share_of_limit,included,signature,note
+1,B1,"2026-11-29, first session (R19)",64,8.2,8.05,AU,8.05,12.1352,0.6634,yes,not recorded,
+2,B1,"2026-11-29, first session (R19)",64,8.2,6.62,AU,6.62,12.1352,0.5455,yes,not recorded,
+3,B1,"2026-11-29, first session (R19)",64,8.2,9.59,AU,9.59,12.1352,0.7903,yes,not recorded,
+4,B1,"2026-11-29, first session (R19)",64,8.2,10.62,AU,10.62,12.1352,0.8751,yes,not recorded,
+5,B1,"2026-11-29, first session (R19)",64,8.2,4.93,AU,4.93,12.1352,0.4063,yes,not recorded,
+6,B1,"2026-11-29, first session (R19)",32,16.6,3.45,AU,3.45,5.008,0.6889,yes,not recorded,
+7,B1,"2026-11-29, first session (R19)",32,16.6,2.44,AU,2.44,5.008,0.4872,yes,not recorded,
+8,B1,"2026-11-29, first session (R19)",32,16.6,4.55,AU,4.55,5.008,0.9085,yes,not recorded,
+9,B1,"2026-11-29, first session (R19)",32,16.6,3.1,AU,3.1,5.008,0.6190,yes,not recorded,
+10,B1,"2026-11-29, first session (R19)",32,16.6,0.94,AU,0.94,5.008,0.1877,yes,not recorded,
+11,B1,"2026-11-29, first session (R19)",16,33.2,1.08,AU,1.08,1.60641,0.6723,yes,not recorded,
+12,B1,"2026-11-29, first session (R19)",16,33.2,0.86,AU,0.86,1.60641,0.5354,yes,not recorded,
+13,B1,"2026-11-29, first session (R19)",16,33.2,0.19,AU,0.19,1.60641,0.1183,yes,not recorded,
+14,B1,"2026-11-29, first session (R19)",16,33.2,0.58,AU,0.58,1.60641,0.3611,yes,not recorded,
+15,B1,"2026-11-29, first session (R19)",16,33.2,1.25,AU,1.25,1.60641,0.7781,yes,not recorded,
+16,B1,"2026-11-29, first session (R19)",64,8.3,0.18,AU,0.18,12.1088,0.0149,yes,not recorded,
+17,B1,"2026-11-29, first session (R19)",64,8.3,8.92,AU,8.92,12.1088,0.7367,yes,not recorded,
+18,B1,"2026-11-29, first session (R19)",64,8.3,10.49,AU,10.49,12.1088,0.8663,yes,not recorded,
+19,B1,"2026-11-29, first session (R19)",64,8.3,4.08,AU,4.08,12.1088,0.3369,yes,not recorded,
+20,B1,"2026-11-29, first session (R19)",64,8.3,10.19,AU,10.19,12.1088,0.8415,yes,not recorded,
+21,B1,"2026-11-29, first session (R19)",32,16.5,4.17,AU,4.17,5.02002,0.8307,yes,not recorded,
+22,B1,"2026-11-29, first session (R19)",32,16.5,2.16,AU,2.16,5.02002,0.4303,yes,not recorded,
+23,B1,"2026-11-29, first session (R19)",32,16.5,4.41,AU,4.41,5.02002,0.8785,yes,not recorded,
+24,B1,"2026-11-29, first session (R19)",32,16.5,2.97,AU,2.97,5.02002,0.5916,yes,not recorded,
+25,B1,"2026-11-29, first session (R19)",32,16.5,4.1,AU,4.1,5.02002,0.8167,yes,not recorded,
+26,B1,"2026-11-29, first session (R19)",16,32.8,1.45,AU,1.45,1.6257,0.8919,yes,not recorded,
+27,B1,"2026-11-29, first session (R19)",16,32.8,0.93,AU,0.93,1.6257,0.5721,yes,not recorded,
+28,B1,"2026-11-29, first session (R19)",16,32.8,0.93,AU,0.93,1.6257,0.5721,yes,not recorded,
+29,B1,"2026-11-29, first session (R19)",16,32.8,0.95,AU,0.95,1.6257,0.5844,yes,not recorded,
+30,B1,"2026-11-29, first session (R19)",16,32.8,0.9,AU,0.9,1.6257,0.5536,yes,not recorded,
+31,B1,"2026-11-29, first session (R19)",16,14.4,0.44,AU,0.44,2.63785,0.1668,yes,not recorded,formation off target
+32,B1,"2026-11-29, first session (R19)",16,14.4,1.64,AU,1.64,2.63785,0.6217,yes,not recorded,formation off target
+33,B1,"2026-11-29, first session (R19)",16,14.4,2.04,AU,2.04,2.63785,0.7734,yes,not recorded,formation off target
+34,B1,"2026-11-29, first session (R19)",16,14.4,0.76,AU,0.76,2.63785,0.2881,yes,not recorded,formation off target
+35,B1,"2026-11-29, first session (R19)",16,14.4,1.3,AU,1.3,2.63785,0.4928,yes,not recorded,formation off target
+36,B1,"2026-11-29, first session (R19)",16,14.4,2.61,AU,2.61,2.63785,0.9894,yes,not recorded,formation off target
+37,B1,"2026-11-29, first session (R19)",16,14.4,1.83,AU,1.83,2.63785,0.6937,yes,not recorded,formation off target
+38,B1,"2026-11-29, first session (R19)",16,14.4,0.63,AU,0.63,2.63785,0.2388,yes,not recorded,formation off target
+39,B1,"2026-11-29, first session (R19)",16,14.4,0.91,AU,0.91,2.63785,0.3450,yes,not recorded,formation off target
+40,B1,"2026-11-29, first session (R19)",16,14.4,2.11,AU,2.11,2.63785,0.7999,yes,not recorded,formation off target
+41,B2,"2026-11-29, second session",64,8.3,3.35,AU,3.35,12.1088,0.2767,yes,Level I,
+42,B2,"2026-11-29, second session",64,8.3,4.67,AU,4.67,12.1088,0.3857,yes,Level I,
+43,B2,"2026-11-29, second session",64,8.3,11.35,AU,11.35,12.1088,0.9373,yes,Level I,
+44,B2,"2026-11-29, second session",64,8.3,11.75,AU,11.75,12.1088,0.9704,yes,Level I,
+45,B2,"2026-11-29, second session",64,8.3,4.38,AU,4.38,12.1088,0.3617,yes,Level I,
+46,B2,"2026-11-29, second session",64,8.3,7.89,AU,7.89,12.1088,0.6516,yes,Level I,
+47,B2,"2026-11-29, second session",64,8.3,1.16,AU,1.16,12.1088,0.0958,yes,Level I,
+48,B2,"2026-11-29, second session",64,8.3,5.76,AU,5.76,12.1088,0.4757,yes,Level I,
+49,B2,"2026-11-29, second session",16,33.2,1.31,AU,1.31,1.60641,0.8155,yes,Level I,
+50,B2,"2026-11-29, second session",16,33.2,0.38,AU,0.38,1.60641,0.2366,yes,Level I,
+51,B2,"2026-11-29, second session",16,33.2,0.13,AU,0.13,1.60641,0.0809,yes,Level I,
+52,B2,"2026-11-29, second session",16,33.2,0.84,AU,0.84,1.60641,0.5229,yes,Level I,
+53,B2,"2026-11-29, second session",16,33.2,9742,km,6.51212e-05,1.60641,,no,Level I,"truncated km reading: Distance column too narrow, digits cut off; excluded"
+54,B2,"2026-11-29, second session",16,33.2,0.1,AU,0.1,1.60641,0.0623,yes,Level I,
+55,B2,"2026-11-29, second session",16,33.2,0.83,AU,0.83,1.60641,0.5167,yes,Level I,
+56,B2,"2026-11-29, second session",8,66.4,9270,km,6.19661e-05,0.203213,,no,Level I,"truncated km reading: Distance column too narrow, digits cut off; excluded"
+57,B2,"2026-11-29, second session",8,66.4,0.14,AU,0.14,0.203213,0.6889,yes,Level I,
+58,B2,"2026-11-29, second session",8,66.4,1819,km,1.21593e-05,0.203213,,no,Level I,"truncated km reading: Distance column too narrow, digits cut off; excluded"
+59,B2,"2026-11-29, second session",8,66.4,0.14,AU,0.14,0.203213,0.6889,yes,Level I,
+60,B2,"2026-11-29, second session",8,66.4,0.07,AU,0.07,0.203213,0.3445,yes,Level I,
+61,B2,"2026-11-29, second session",8,66.4,3655,km,2.44322e-05,0.203213,,no,Level I,"truncated km reading: Distance column too narrow, digits cut off; excluded"
+62,B2,"2026-11-29, second session",8,66.4,7569,km,5.05956e-05,0.203213,,no,Level I,"truncated km reading: Distance column too narrow, digits cut off; excluded"
+63,B2,"2026-11-29, second session",8,66.4,5149,km,3.44189e-05,0.203213,,no,Level I,"truncated km reading: Distance column too narrow, digits cut off; excluded"
+64,B2,"2026-11-29, second session",2,76.7,5333,km,3.56489e-05,0.02443,,no,Level III,"truncated km reading: Distance column too narrow, digits cut off; excluded; probes slightly tightened"
+65,B2,"2026-11-29, second session",2,76.7,5088,km,3.40112e-05,0.02443,,no,Level III,"truncated km reading: Distance column too narrow, digits cut off; excluded; probes slightly tightened"
+66,B2,"2026-11-29, second session",2,76.7,3847,km,2.57156e-05,0.02443,,no,Level III,"truncated km reading: Distance column too narrow, digits cut off; excluded; probes slightly tightened"
+67,B2,"2026-11-29, second session",2,76.7,8534,km,5.70463e-05,0.02443,,no,Level III,"truncated km reading: Distance column too narrow, digits cut off; excluded; probes slightly tightened"
+68,B2,"2026-11-29, second session",2,76.7,5097,km,3.40713e-05,0.02443,,no,Level III,"truncated km reading: Distance column too narrow, digits cut off; excluded; probes slightly tightened"
+69,B2,"2026-11-29, second session",2,76.7,2149,km,1.43652e-05,0.02443,,no,Level III,"truncated km reading: Distance column too narrow, digits cut off; excluded; probes slightly tightened"
+70,B2,"2026-11-29, second session",2,76.7,7986,km,5.33831e-05,0.02443,,no,Level III,"truncated km reading: Distance column too narrow, digits cut off; excluded; probes slightly tightened"
+71,B3,"2026-11-29, third session (full km digits)",2,72.7,524409,km,0.00350546,0.0335381,0.1045,yes,not recorded,
+72,B3,"2026-11-29, third session (full km digits)",2,72.7,3115103,km,0.0208232,0.0335381,0.6209,yes,not recorded,
+73,B3,"2026-11-29, third session (full km digits)",2,72.7,1528723,km,0.0102189,0.0335381,0.3047,yes,not recorded,
+74,B3,"2026-11-29, third session (full km digits)",2,72.7,2850006,km,0.0190511,0.0335381,0.5680,yes,not recorded,
+75,B3,"2026-11-29, third session (full km digits)",2,72.7,705274,km,0.00471447,0.0335381,0.1406,yes,not recorded,
+76,B3,"2026-11-29, third session (full km digits)",2,72.7,4352015,km,0.0290914,0.0335381,0.8674,yes,not recorded,
+77,B3,"2026-11-29, third session (full km digits)",2,72.7,3384911,km,0.0226267,0.0335381,0.6747,yes,not recorded,
+78,B3,"2026-11-29, third session (full km digits)",2,72.7,3018539,km,0.0201777,0.0335381,0.6016,yes,not recorded,
+79,B3,"2026-11-29, third session (full km digits)",2,72.7,4152606,km,0.0277585,0.0335381,0.8277,yes,not recorded,
+80,B3,"2026-11-29, third session (full km digits)",2,72.7,3892436,km,0.0260193,0.0335381,0.7758,yes,not recorded,
+81,B3,"2026-11-29, third session (full km digits)",2,72.7,1182636,km,0.00790543,0.0335381,0.2357,yes,not recorded,
+82,B3,"2026-11-29, third session (full km digits)",2,72.7,1272271,km,0.00850461,0.0335381,0.2536,yes,not recorded,
+83,B3,"2026-11-29, third session (full km digits)",2,72.7,2929459,km,0.0195822,0.0335381,0.5839,yes,not recorded,
+84,B3,"2026-11-29, third session (full km digits)",2,72.7,3943298,km,0.0263593,0.0335381,0.7860,yes,not recorded,
+85,B3,"2026-11-29, third session (full km digits)",2,72.7,4424345,km,0.0295749,0.0335381,0.8818,yes,not recorded,
+86,B3,"2026-11-29, third session (full km digits)",2,72.7,4534834,km,0.0303135,0.0335381,0.9039,yes,not recorded,
+87,B3,"2026-11-29, third session (full km digits)",2,72.7,132745,km,0.000887346,0.0335381,0.0265,yes,not recorded,
+88,B3,"2026-11-29, third session (full km digits)",2,72.7,1712716,km,0.0114488,0.0335381,0.3414,yes,not recorded,
+89,B3,"2026-11-29, third session (full km digits)",2,72.7,2748244,km,0.0183709,0.0335381,0.5478,yes,not recorded,
+90,B3,"2026-11-29, third session (full km digits)",2,72.7,4150979,km,0.0277476,0.0335381,0.8273,yes,not recorded,
+91,B3,"2026-11-29, third session (full km digits)",1,86.9,551492,km,0.0036865,0.00386122,0.9547,yes,not recorded,range recalled as 1 AU after the session
+92,B3,"2026-11-29, third session (full km digits)",1,86.9,164678,km,0.0011008,0.00386122,0.2851,yes,not recorded,range recalled as 1 AU after the session
+93,B3,"2026-11-29, third session (full km digits)",1,86.9,439225,km,0.00293604,0.00386122,0.7604,yes,not recorded,range recalled as 1 AU after the session
+94,B3,"2026-11-29, third session (full km digits)",1,86.9,261302,km,0.0017467,0.00386122,0.4524,yes,not recorded,range recalled as 1 AU after the session
+95,B3,"2026-11-29, third session (full km digits)",1,86.9,373440,km,0.00249629,0.00386122,0.6465,yes,not recorded,range recalled as 1 AU after the session
+96,B3,"2026-11-29, third session (full km digits)",1,86.9,125748,km,0.000840573,0.00386122,0.2177,yes,not recorded,range recalled as 1 AU after the session
+97,B3,"2026-11-29, third session (full km digits)",1,86.9,277249,km,0.0018533,0.00386122,0.4800,yes,not recorded,range recalled as 1 AU after the session
+98,B3,"2026-11-29, third session (full km digits)",1,86.9,270660,km,0.00180925,0.00386122,0.4686,yes,not recorded,range recalled as 1 AU after the session
+99,B3,"2026-11-29, third session (full km digits)",1,86.9,333745,km,0.00223095,0.00386122,0.5778,yes,not recorded,range recalled as 1 AU after the session
+100,B3,"2026-11-29, third session (full km digits)",1,86.9,553174,km,0.00369774,0.00386122,0.9577,yes,not recorded,range recalled as 1 AU after the session
+101,B3,"2026-11-29, third session (full km digits)",1,86.9,332423,km,0.00222211,0.00386122,0.5755,yes,not recorded,range recalled as 1 AU after the session
+102,B3,"2026-11-29, third session (full km digits)",1,86.9,127601,km,0.00085296,0.00386122,0.2209,yes,not recorded,range recalled as 1 AU after the session
+103,B3,"2026-11-29, third session (full km digits)",1,86.9,224548,km,0.00150101,0.00386122,0.3887,yes,not recorded,range recalled as 1 AU after the session
+104,B3,"2026-11-29, third session (full km digits)",1,86.9,249338,km,0.00166672,0.00386122,0.4317,yes,not recorded,range recalled as 1 AU after the session
+105,B3,"2026-11-29, third session (full km digits)",1,86.9,360313,km,0.00240854,0.00386122,0.6238,yes,not recorded,range recalled as 1 AU after the session
+106,B3,"2026-11-29, third session (full km digits)",1,86.9,301454,km,0.0020151,0.00386122,0.5219,yes,not recorded,range recalled as 1 AU after the session
+107,B3,"2026-11-29, third session (full km digits)",1,86.9,517395,km,0.00345857,0.00386122,0.8957,yes,not recorded,range recalled as 1 AU after the session
+108,B3,"2026-11-29, third session (full km digits)",1,86.9,438423,km,0.00293068,0.00386122,0.7590,yes,not recorded,range recalled as 1 AU after the session
+109,B3,"2026-11-29, third session (full km digits)",1,86.9,202177,km,0.00135147,0.00386122,0.3500,yes,not recorded,range recalled as 1 AU after the session
+110,B3,"2026-11-29, third session (full km digits)",1,86.9,373098,km,0.00249401,0.00386122,0.6459,yes,not recorded,range recalled as 1 AU after the session
+111,B3,"2026-11-29, third session (full km digits)",2,49.2,0.09,AU,0.09,0.116129,0.7750,yes,not recorded,
+112,B3,"2026-11-29, third session (full km digits)",2,49.2,0.11,AU,0.11,0.116129,0.9472,yes,not recorded,
+113,B3,"2026-11-29, third session (full km digits)",2,49.2,0.11,AU,0.11,0.116129,0.9472,yes,not recorded,
+114,B3,"2026-11-29, third session (full km digits)",2,49.2,8580302,km,0.0573558,0.116129,0.4939,yes,not recorded,
+115,B3,"2026-11-29, third session (full km digits)",2,49.2,0.11,AU,0.11,0.116129,0.9472,yes,not recorded,
+116,B3,"2026-11-29, third session (full km digits)",2,49.2,4441207,km,0.0296876,0.116129,0.2556,yes,not recorded,
+117,B3,"2026-11-29, third session (full km digits)",2,49.2,129149,km,0.000863308,0.116129,0.0074,yes,not recorded,
+118,B3,"2026-11-29, third session (full km digits)",2,49.2,9889206,km,0.0661053,0.116129,0.5692,yes,not recorded,
+119,B3,"2026-11-29, third session (full km digits)",2,49.2,0.11,AU,0.11,0.116129,0.9472,yes,not recorded,
+120,B3,"2026-11-29, third session (full km digits)",2,49.2,0.09,AU,0.09,0.116129,0.7750,yes,not recorded,
+121,B3,"2026-11-29, third session (full km digits)",2,49.2,6619977,km,0.0442518,0.116129,0.3811,yes,not recorded,
+122,B3,"2026-11-29, third session (full km digits)",2,49.2,0.08,AU,0.08,0.116129,0.6889,yes,not recorded,
+123,B3,"2026-11-29, third session (full km digits)",2,49.2,0.07,AU,0.07,0.116129,0.6028,yes,not recorded,
+124,B3,"2026-11-29, third session (full km digits)",2,49.2,0.07,AU,0.07,0.116129,0.6028,yes,not recorded,
+125,B3,"2026-11-29, third session (full km digits)",2,49.2,6094118,km,0.0407367,0.116129,0.3508,yes,not recorded,
+126,B3,"2026-11-29, third session (full km digits)",2,49.2,0.1,AU,0.1,0.116129,0.8611,yes,not recorded,
+127,B3,"2026-11-29, third session (full km digits)",2,49.2,269735,km,0.00180307,0.116129,0.0155,yes,not recorded,
+128,B3,"2026-11-29, third session (full km digits)",2,49.2,0.08,AU,0.08,0.116129,0.6889,yes,not recorded,
+129,B3,"2026-11-29, third session (full km digits)",2,49.2,7666894,km,0.05125,0.116129,0.4413,yes,not recorded,
+130,B3,"2026-11-29, third session (full km digits)",2,49.2,0.09,AU,0.09,0.116129,0.7750,yes,not recorded,
+131,B3,"2026-11-29, third session (full km digits)",2,49.2,0.1,AU,0.1,0.116129,0.8611,yes,not recorded,
+132,B4,"2026-11-29, fourth session (full km digits)",2,76.9,46010,km,0.000307558,0.0240124,0.0128,yes,not recorded,
+133,B4,"2026-11-29, fourth session (full km digits)",2,76.9,1122342,km,0.00750239,0.0240124,0.3124,yes,not recorded,
+134,B4,"2026-11-29, fourth session (full km digits)",2,76.9,702060,km,0.00469298,0.0240124,0.1954,yes,not recorded,
+135,B4,"2026-11-29, fourth session (full km digits)",2,76.9,3361034,km,0.0224671,0.0240124,0.9356,yes,not recorded,
+136,B4,"2026-11-29, fourth session (full km digits)",2,76.9,3548228,km,0.0237184,0.0240124,0.9878,yes,not recorded,
+137,B4,"2026-11-29, fourth session (full km digits)",2,76.9,1577258,km,0.0105433,0.0240124,0.4391,yes,not recorded,
+138,B4,"2026-11-29, fourth session (full km digits)",2,76.9,3210648,km,0.0214619,0.0240124,0.8938,yes,not recorded,
+139,B4,"2026-11-29, fourth session (full km digits)",2,76.9,1242501,km,0.00830561,0.0240124,0.3459,yes,not recorded,
+140,B4,"2026-11-29, fourth session (full km digits)",2,76.9,3089113,km,0.0206494,0.0240124,0.8599,yes,not recorded,
+141,B4,"2026-11-29, fourth session (full km digits)",2,76.9,1017585,km,0.00680214,0.0240124,0.2833,yes,not recorded,
+142,B4,"2026-11-29, fourth session (full km digits)",2,76.9,3176312,km,0.0212323,0.0240124,0.8842,yes,not recorded,
+143,B4,"2026-11-29, fourth session (full km digits)",2,76.9,3460095,km,0.0231293,0.0240124,0.9632,yes,not recorded,
+144,B4,"2026-11-29, fourth session (full km digits)",2,76.9,2833061,km,0.0189378,0.0240124,0.7887,yes,not recorded,
+145,B4,"2026-11-29, fourth session (full km digits)",2,76.9,548674,km,0.00366766,0.0240124,0.1527,yes,not recorded,
+146,B4,"2026-11-29, fourth session (full km digits)",2,76.9,1457139,km,0.00974037,0.0240124,0.4056,yes,not recorded,
+147,B4,"2026-11-29, fourth session (full km digits)",2,76.9,532099,km,0.00355686,0.0240124,0.1481,yes,not recorded,
+148,B4,"2026-11-29, fourth session (full km digits)",2,76.9,532099,km,0.00355686,0.0240124,0.1481,yes,not recorded,
+149,B4,"2026-11-29, fourth session (full km digits)",2,76.9,1562786,km,0.0104466,0.0240124,0.4350,yes,not recorded,
+150,B4,"2026-11-29, fourth session (full km digits)",2,76.9,2758256,km,0.0184378,0.0240124,0.7678,yes,not recorded,
+151,B4,"2026-11-29, fourth session (full km digits)",2,76.9,1143787,km,0.00764574,0.0240124,0.3184,yes,not recorded,
+152,B4,"2026-11-29, fourth session (full km digits)",2,80.8,1994341,km,0.0133313,0.0165888,0.8036,yes,not recorded,
+153,B4,"2026-11-29, fourth session (full km digits)",2,80.8,1608446,km,0.0107518,0.0165888,0.6481,yes,not recorded,
+154,B4,"2026-11-29, fourth session (full km digits)",2,80.8,108010,km,0.000722002,0.0165888,0.0435,yes,not recorded,
+155,B4,"2026-11-29, fourth session (full km digits)",2,80.8,1223204,km,0.00817661,0.0165888,0.4929,yes,not recorded,
+156,B4,"2026-11-29, fourth session (full km digits)",2,80.8,1984714,km,0.013267,0.0165888,0.7998,yes,not recorded,
+157,B4,"2026-11-29, fourth session (full km digits)",2,80.8,810693,km,0.00541915,0.0165888,0.3267,yes,not recorded,
+158,B4,"2026-11-29, fourth session (full km digits)",2,80.8,1508969,km,0.0100868,0.0165888,0.6081,yes,not recorded,
+159,B4,"2026-11-29, fourth session (full km digits)",2,80.8,544383,km,0.00363898,0.0165888,0.2194,yes,not recorded,
+160,B4,"2026-11-29, fourth session (full km digits)",2,80.8,1588207,km,0.0106165,0.0165888,0.6400,yes,not recorded,
+161,B4,"2026-11-29, fourth session (full km digits)",2,80.8,455586,km,0.0030454,0.0165888,0.1836,yes,not recorded,
+162,B4,"2026-11-29, fourth session (full km digits)",2,80.8,330186,km,0.00220716,0.0165888,0.1331,yes,not recorded,
+163,B4,"2026-11-29, fourth session (full km digits)",2,80.8,1602118,km,0.0107095,0.0165888,0.6456,yes,not recorded,
+164,B4,"2026-11-29, fourth session (full km digits)",2,80.8,2033932,km,0.013596,0.0165888,0.8196,yes,not recorded,
+165,B4,"2026-11-29, fourth session (full km digits)",2,80.8,1162874,km,0.00777333,0.0165888,0.4686,yes,not recorded,
+166,B4,"2026-11-29, fourth session (full km digits)",2,80.8,1865952,km,0.0124731,0.0165888,0.7519,yes,not recorded,
+167,B4,"2026-11-29, fourth session (full km digits)",2,80.8,2187879,km,0.0146251,0.0165888,0.8816,yes,not recorded,
+168,B4,"2026-11-29, fourth session (full km digits)",2,80.8,909377,km,0.00607881,0.0165888,0.3664,yes,not recorded,
+169,B4,"2026-11-29, fourth session (full km digits)",2,80.8,1460688,km,0.0097641,0.0165888,0.5886,yes,not recorded,
+170,B4,"2026-11-29, fourth session (full km digits)",2,80.8,1713757,km,0.0114558,0.0165888,0.6906,yes,not recorded,
+171,B4,"2026-11-29, fourth session (full km digits)",2,80.8,4178,km,2.79282e-05,0.0165888,0.0017,yes,not recorded,
+172,B4,"2026-11-29, fourth session (full km digits)",1,92.0,29885,km,0.000199769,0.00144,0.1387,yes,not recorded,
+173,B4,"2026-11-29, fourth session (full km digits)",1,92.0,133877,km,0.000894912,0.00144,0.6215,yes,not recorded,
+174,B4,"2026-11-29, fourth session (full km digits)",1,92.0,129464,km,0.000865413,0.00144,0.6010,yes,not recorded,
+175,B4,"2026-11-29, fourth session (full km digits)",1,92.0,152116,km,0.00101683,0.00144,0.7061,yes,not recorded,
+176,B4,"2026-11-29, fourth session (full km digits)",1,92.0,149637,km,0.00100026,0.00144,0.6946,yes,not recorded,
+177,B4,"2026-11-29, fourth session (full km digits)",1,92.0,80373,km,0.00053726,0.00144,0.3731,yes,not recorded,
+178,B4,"2026-11-29, fourth session (full km digits)",1,92.0,20702,km,0.000138384,0.00144,0.0961,yes,not recorded,
+179,B4,"2026-11-29, fourth session (full km digits)",1,92.0,97821,km,0.000653893,0.00144,0.4541,yes,not recorded,
+180,B4,"2026-11-29, fourth session (full km digits)",1,92.0,93982,km,0.000628231,0.00144,0.4363,yes,not recorded,
+181,B4,"2026-11-29, fourth session (full km digits)",1,92.0,30104,km,0.000201233,0.00144,0.1397,yes,not recorded,
+182,B4,"2026-11-29, fourth session (full km digits)",1,92.0,190207,km,0.00127146,0.00144,0.8830,yes,not recorded,
+183,B4,"2026-11-29, fourth session (full km digits)",1,92.0,46813,km,0.000312926,0.00144,0.2173,yes,not recorded,
+184,B4,"2026-11-29, fourth session (full km digits)",1,92.0,202962,km,0.00135672,0.00144,0.9422,yes,not recorded,
+185,B4,"2026-11-29, fourth session (full km digits)",1,92.0,44713,km,0.000298888,0.00144,0.2076,yes,not recorded,
+186,B4,"2026-11-29, fourth session (full km digits)",1,92.0,77767,km,0.00051984,0.00144,0.3610,yes,not recorded,
+187,B4,"2026-11-29, fourth session (full km digits)",1,92.0,213837,km,0.00142941,0.00144,0.9926,yes,not recorded,
+188,B4,"2026-11-29, fourth session (full km digits)",1,92.0,189264,km,0.00126515,0.00144,0.8786,yes,not recorded,
+189,B4,"2026-11-29, fourth session (full km digits)",1,92.0,85632,km,0.000572415,0.00144,0.3975,yes,not recorded,
+190,B4,"2026-11-29, fourth session (full km digits)",1,92.0,20574,km,0.000137529,0.00144,0.0955,yes,not recorded,
+191,B4,"2026-11-29, fourth session (full km digits)",1,92.0,44595,km,0.000298099,0.00144,0.2070,yes,not recorded,

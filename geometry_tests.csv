@@ -1,0 +1,7 @@
+Test,Probes seeing the target,Layout,Maths predicts,Client showed,Matches maths
+R9,1,"One probe, 32 AU and 8 AU; ship sitting on the signature",Sphere surface through the target,"Red sphere centred on the probe, follows it when moved; target at >=94% of its radius in a flat view (on the shell)",yes
+R13,2,"Two Pinpoint ring probes, 32 AU","Circle square to the probe axis, centred on it, through the target","Circle square to the axis, centred on it, passing the target",yes
+R10,3,"Three level probes (centre + 2 ring), ~10 AU above the target, 32 AU",Two points mirrored across the probes' plane,"Vertical line, one end at the target, the other mirrored above the probes",yes
+R12,3,"Pinpoint top, centre, bottom (a straight line), target off to the side, 32 AU",Circle around the line,One point at the target,no
+R11,4,"Four level probes (centre + 3 ring), ~10 AU above the target, 32 AU",Two points mirrored across the probes' plane,"One point at the target, no mirror",no
+R6,4,"Top + centre + 2 ring (not coplanar), 32 AU",One point,"One point, 9.5% signal, 0.83 AU from the target",yes
