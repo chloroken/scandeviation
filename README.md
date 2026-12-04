@@ -1,1 +1,2 @@
-https://chloroken.com/scan-deviation
+https://www.youtube.com/watch?v=BtPNFBrFkCs
+https://wiki.chloroken.com/scan-deviation
