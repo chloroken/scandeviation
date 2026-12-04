@@ -1,3 +1,3 @@
 https://www.youtube.com/watch?v=BtPNFBrFkCs
 
-https://wiki.chloroken.com/scan-deviation
+https://wiki.chloroken.com/scan-deviation-geometry
