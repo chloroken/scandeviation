@@ -1,1 +1,1 @@
-[Video](https://www.youtube.com/watch?v=BtPNFBrFkCs) | [Article](https://github.com/chloroken/scandeviation)
+[Video](https://www.youtube.com/watch?v=BtPNFBrFkCs) | [Article](https://wiki.chloroken.com/scan-deviation-geometry)
